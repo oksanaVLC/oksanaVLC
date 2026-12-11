@@ -1,11 +1,8 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img alt="Oksana Golubeva, Full Stack Developer and Web Designer" src="assets/banner-light.svg" width="100%">
-</picture>
+<img alt="Oksana Golubeva, Full Stack Developer and AI Engineer. Multilingual web development." src="assets/banner.jpg" width="100%">
 
 <br>
 
-I'm a multilingual full-stack developer and web designer based in Valencia, Spain. I build web applications end to end, from the interface design in Figma to the database behind it, with a focus on clean, accessible products that work in more than one language.
+I'm Oksana Golubeva, a full-stack developer and AI engineer based in Valencia, Spain, specialising in multilingual web development. I build web applications end to end, from the interface design in Figma to the database behind it, with a focus on clean, accessible products that work in more than one language.
 
 I mostly work with **Angular**, **Next.js** and **Astro** on the front end, and **Laravel**, **REST APIs** and **Supabase** on the back end.
 
