@@ -1,6 +1,10 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img alt="Oksana Golubeva, Full Stack Developer and Web Designer" src="assets/banner-light.svg" width="100%">
+ <img
+  src="assets/banner.jpg"
+  alt="Oksana Golubeva, Full Stack Developer and Web Designer"
+  width="100%"
+>
 </picture>
 
 <br>
