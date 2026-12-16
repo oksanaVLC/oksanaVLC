@@ -1,4 +1,4 @@
- <picture>
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
   <img alt="Oksana Golubeva, Full Stack Developer and Web Designer" src="assets/banner-light.svg" width="100%">
 </picture>
