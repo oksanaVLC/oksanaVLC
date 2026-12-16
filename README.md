@@ -17,16 +17,17 @@ I mainly work with **Angular, Next.js and Astro** on the front end, and **Larave
     </td>
     <td align="center" width="33%">
       <h3>Spanish</h3>
-      <img src="https://img.shields.io/badge/C2-Proficient-1f6f86?style=for-the-badge&labelColor=c0262d" height="40" alt="C2 Proficient">
+      <img src="https://img.shields.io/badge/C2-Proficient-1b2a4e?style=for-the-badge&labelColor=d4a017" height="40" alt="C2 Proficient">
     </td>
     <td align="center" width="33%">
       <h3>English</h3>
-      <img src="https://img.shields.io/badge/C2-Proficient-1f6f86?style=for-the-badge&labelColor=c0262d" height="40" alt="C2 Proficient">
+      <img src="https://img.shields.io/badge/C2-Proficient-1b2a4e?style=for-the-badge&labelColor=d4a017" height="40" alt="C2 Proficient">
     </td>
   </tr>
 </table>
 
 <p align="center"><sub>I design and build multilingual websites as a matter of course, not as an add-on.</sub></p>
+
 
 ---
 
