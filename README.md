@@ -7,6 +7,28 @@ I'm a multilingual **Full Stack Developer and Web Designer** based in Valencia, 
 I mainly work with **Angular, Next.js and Astro** on the front end, and **Laravel, REST APIs and Supabase** on the back end.
 
 ---
+## Languages
+
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <h3>Russian</h3>
+      <img src="https://img.shields.io/badge/Native-1b2a4e?style=for-the-badge" height="40" alt="Native">
+    </td>
+    <td align="center" width="33%">
+      <h3>Spanish</h3>
+      <img src="https://img.shields.io/badge/C2-Proficient-1f6f86?style=for-the-badge&labelColor=c0262d" height="40" alt="C2 Proficient">
+    </td>
+    <td align="center" width="33%">
+      <h3>English</h3>
+      <img src="https://img.shields.io/badge/C2-Proficient-1f6f86?style=for-the-badge&labelColor=c0262d" height="40" alt="C2 Proficient">
+    </td>
+  </tr>
+</table>
+
+<p align="center"><sub>I design and build multilingual websites as a matter of course, not as an add-on.</sub></p>
+
+---
 
 ## Selected work
 
@@ -109,19 +131,6 @@ I mainly work with **Angular, Next.js and Astro** on the front end, and **Larave
 </p>
 
 <sub>Also: REST APIs, UI/UX design, on-page SEO and multilingual website architecture.</sub>
-
----
-
-## Languages
-
-| Language | Level |
-|:--|:--|
-| Russian | Native |
-| Spanish | C2 |
-| English | C2 |
-| French | B1 |
-
-I design and build multilingual websites as a matter of course, not as an add-on.
 
 ---
 
