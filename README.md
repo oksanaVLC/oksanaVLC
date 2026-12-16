@@ -1,11 +1,4 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
- <img
-  src="assets/banner.jpg"
-  alt="Oksana Golubeva, Full Stack Developer and Web Designer"
-  width="100%"
->
-</picture>
+<img src="assets/banner.jpg" alt="Oksana Golubeva, Full Stack Developer and Web Designer" width="100%">
 
 <br>
 
@@ -20,36 +13,52 @@ I mainly work with **Angular, Next.js and Astro** on the front end, and **Larave
 <table>
   <tr>
     <td width="50%" valign="top">
+      <img src="assets/projects/safe-chess.png" width="64" height="64" align="left" alt="Safe Chess logo">
       <h3><a href="https://www.safechess.es">Safe Chess ↗</a></h3>
-      <p>An ad-free chess app designed for children. Play against a robot with five difficulty levels, invite friends via QR code, undo moves and use the game clock. Available as an installable PWA.</p>
+      <br clear="left">
+      <p>An ad-free chess app for children. Play a robot with five difficulty levels, invite friends with a QR code, undo moves and use the game clock. Installable as a PWA.</p>
       <p>
-        <img src="https://skillicons.dev/icons?i=nextjs,ts,supabase" height="32" alt="Next.js, TypeScript, Supabase">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" height="24" alt="Next.js">&nbsp;
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="24" alt="TypeScript">&nbsp;
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/supabase/supabase-original.svg" height="24" alt="Supabase">
       </p>
       <sub>Stripe · chess.js · PWA</sub>
     </td>
     <td width="50%" valign="top">
+      <img src="assets/projects/business-english.png" width="64" height="64" align="left" alt="Business English logo">
       <h3><a href="https://b-english.netlify.app/">Business English ↗</a></h3>
-      <p>A learning platform with business English lessons organised by industry, including reading materials, speaking practice, downloadable PDFs, tests and a certificate exam.</p>
+      <br clear="left">
+      <p>Business English vocabulary organised by industry, with flip cards and pronunciation for every word. Lessons are coming soon.</p>
       <p>
-        <img src="https://skillicons.dev/icons?i=angular,ts" height="32" alt="Angular, TypeScript">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angular/angular-original.svg" height="24" alt="Angular">&nbsp;
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="24" alt="TypeScript">
       </p>
       <sub>Angular Signals · SSG · i18n</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
+      <img src="assets/projects/english-online-school.png" width="64" height="64" align="left" alt="English Maximizer School logo">
       <h3><a href="https://english-maximizer-school.netlify.app/">English Online School ↗</a></h3>
-      <p>An online learning platform featuring level assessment tests, learning resources for different skills and a content management panel.</p>
+      <br clear="left">
+      <p>An online learning platform with level tests, learning resources for each skill and a content management panel.</p>
       <p>
-        <img src="https://skillicons.dev/icons?i=angular,laravel,php,mysql" height="32" alt="Angular, Laravel, PHP, MySQL">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angular/angular-original.svg" height="24" alt="Angular">&nbsp;
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/laravel/laravel-original.svg" height="24" alt="Laravel">&nbsp;
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" height="24" alt="PHP">&nbsp;
+        <img src="assets/icons/mysql.svg" height="24" alt="MySQL">
       </p>
-      <sub>REST API · Full Stack Development</sub>
+      <sub>REST API · Full stack</sub>
     </td>
     <td width="50%" valign="top">
+      <img src="assets/projects/nextbest.png" width="64" height="64" align="left" alt="NextBest logo">
       <h3><a href="https://next-best.netlify.app/">NextBest ↗</a></h3>
-      <p>A live knockout tournament application. Organisers select winners and the tournament bracket updates automatically, with multilingual support.</p>
+      <br clear="left">
+      <p>A live knockout tournament app. The organiser taps a winner and the bracket updates itself, in Russian and Spanish.</p>
       <p>
-        <img src="https://skillicons.dev/icons?i=nextjs,react,ts" height="32" alt="Next.js, React, TypeScript">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" height="24" alt="Next.js">&nbsp;
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="24" alt="React">&nbsp;
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="24" alt="TypeScript">
       </p>
       <sub>i18n · Russian / Spanish</sub>
     </td>
@@ -64,33 +73,48 @@ I mainly work with **Angular, Next.js and Astro** on the front end, and **Larave
 
 ## Technology stack
 
-### Front end
+**Front end**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=angular,ts,js,nextjs,react,astro,html,css,tailwind,bootstrap" alt="Angular, TypeScript, JavaScript, Next.js, React, Astro, HTML, CSS, Tailwind CSS, Bootstrap">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angular/angular-original.svg" height="36" alt="Angular" title="Angular">&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="36" alt="TypeScript" title="TypeScript">&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="36" alt="JavaScript" title="JavaScript">&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" height="36" alt="Next.js" title="Next.js">&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="36" alt="React" title="React">&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/astro/astro-original.svg" height="36" alt="Astro" title="Astro">&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="36" alt="HTML" title="HTML">&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="36" alt="CSS" title="CSS">&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sass/sass-original.svg" height="36" alt="SCSS" title="SCSS">&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" height="36" alt="Tailwind CSS" title="Tailwind CSS">&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" height="36" alt="Bootstrap" title="Bootstrap">
 </p>
 
-### Back end & databases
+**Back end and databases**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=laravel,php,supabase,postgres,mysql" alt="Laravel, PHP, Supabase, PostgreSQL, MySQL">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/laravel/laravel-original.svg" height="36" alt="Laravel" title="Laravel">&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" height="36" alt="PHP" title="PHP">&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/supabase/supabase-original.svg" height="36" alt="Supabase" title="Supabase">&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="36" alt="PostgreSQL" title="PostgreSQL">&nbsp;
+  <img src="assets/icons/mysql.svg" height="36" alt="MySQL" title="MySQL">
 </p>
 
-### Design & tools
+**Design and tools**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=figma,git,github,vscode,netlify" alt="Figma, Git, GitHub, VS Code, Netlify">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" height="36" alt="Figma" title="Figma">&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="36" alt="Git" title="Git">&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="36" alt="VS Code" title="VS Code">&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/netlify/netlify-original.svg" height="36" alt="Netlify" title="Netlify">
 </p>
 
-<p>
-  <sub>Also experienced with REST APIs, UI/UX design, on-page SEO and multilingual website architecture.</sub>
-</p>
+<sub>Also: REST APIs, UI/UX design, on-page SEO and multilingual website architecture.</sub>
 
 ---
 
 ## Languages
 
-| Language | Proficiency |
+| Language | Level |
 |:--|:--|
 | Russian | Native |
 | Spanish | C2 |
