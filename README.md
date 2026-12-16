@@ -9,25 +9,35 @@ I mainly work with **Angular, Next.js and Astro** on the front end, and **Larave
 ---
 ## Languages
 
+
+<div align="center">
 <table>
-  <tr>
-    <td align="center" width="33%">
-      <h3>Russian</h3>
-      <img src="https://img.shields.io/badge/Native-1b2a4e?style=for-the-badge" height="40" alt="Native">
-    </td>
-    <td align="center" width="33%">
-      <h3>Spanish</h3>
-      <img src="https://img.shields.io/badge/C2-Proficient-1b2a4e?style=for-the-badge&labelColor=d4a017" height="40" alt="C2 Proficient">
-    </td>
-    <td align="center" width="33%">
-      <h3>English</h3>
-      <img src="https://img.shields.io/badge/C2-Proficient-1b2a4e?style=for-the-badge&labelColor=d4a017" height="40" alt="C2 Proficient">
-    </td>
-  </tr>
+<tr>
+<td align="center" width="160">
+<img src="https://img.shields.io/badge/Russian-0f1c32?style=for-the-badge" alt="Russian">
+<br>
+<img src="https://img.shields.io/badge/Native-f0e6da?style=for-the-badge" alt="Native">
+</td>
+<td align="center" width="160">
+<img src="https://img.shields.io/badge/English_C2-0f1c32?style=for-the-badge" alt="English C2">
+<br>
+<img src="https://img.shields.io/badge/Proficient-f0e6da?style=for-the-badge" alt="Proficient">
+</td>
+<td align="center" width="160">
+<img src="https://img.shields.io/badge/Spanish_C2-0f1c32?style=for-the-badge" alt="Spanish C2">
+<br>
+<img src="https://img.shields.io/badge/Proficient-f0e6da?style=for-the-badge" alt="Proficient">
+</td>
+<td align="center" width="160">
+<img src="https://img.shields.io/badge/French_B1-0f1c32?style=for-the-badge" alt="French B1">
+<br>
+<img src="https://img.shields.io/badge/Intermediate-f0e6da?style=for-the-badge" alt="Intermediate">
+</td>
+</tr>
 </table>
-
-<p align="center"><sub>I design and build multilingual websites as a matter of course, not as an add-on.</sub></p>
-
+<br>
+<sub><i>Creating digital experiences across languages and cultures.</i></sub>
+</div>
 
 ---
 
