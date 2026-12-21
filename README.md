@@ -59,7 +59,7 @@ I mainly work with **Angular, Next.js and Astro** on the front end, and **Larave
     </td>
     <td width="50%" valign="top">
       <img src="assets/projects/business-english.png" width="64" height="64" align="left" alt="Business English logo">
-      <h3><a href="https://b-english.netlify.app/">Business English ↗</a></h3>
+      <h3><a href="https://englishbyindustry.com/">Business English ↗</a></h3>
       <br clear="left">
       <p>Business English vocabulary organised by industry, with flip cards and pronunciation for every word. Lessons are coming soon.</p>
       <p>
